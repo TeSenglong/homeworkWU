@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Western University Dashboard</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Khmer OS', 'Arial', sans-serif;
+      background-color: #f8f9fa;
+    }
+    .sidebar {
+      background: #0d6efd; /* Bootstrap primary */
+      min-height: 100vh;
+    }
+    .sidebar h4 {
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+    .sidebar nav a {
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 5px;
+      margin-bottom: 5px;
+      transition: background 0.3s;
+    }
+    .sidebar nav a:hover {
+      background: rgba(255, 255, 255, 0.2);
+      text-decoration: none;
+    }
+    .logo {
+      margin-top: auto;
+      text-align: center;
+    }
+    .logo img {
+      max-width: 120px;
+    }
+    .content {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .content h4 {
+      border-bottom: 2px solid #0d6efd;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body class="min-vh-100 d-flex flex-column">
+
+  <div class="container-fluid flex-grow-1">
+    <div class="row h-100">
+
+      <!-- Sidebar for Desktop -->
+      <div class="col-md-3 d-none d-md-flex flex-column sidebar text-white p-3">
+        <h4>សាកលវិទ្យាល័យ<br>Western University</h4>
+        <nav class="flex-grow-1 d-flex flex-column">
+          <a href="./dashboard.html">My Major</a>
+          <a href="./mycourse.html">My Courses</a>
+          <a href="./mygrade.html">My Grades</a>
+          <a href="#">My Library</a>
+          <a href="./events.html">School Events</a>
+        </nav>
+        <div class="logo">
+          <img src="./main/image/Western.png" alt="Logo">
+        </div>
+      </div>
+
+      <!-- Dropdown Menu for Mobile -->
+      <div class="col-12 d-md-none bg-light p-3">
+        <div class="dropdown w-100 mb-3">
+          <button class="btn btn-primary dropdown-toggle w-100" type="button" data-bs-toggle="dropdown">
+            Menu
+          </button>
+          <ul class="dropdown-menu w-100 bg-primary">
+            <li><a class="dropdown-item text-white" href="./dashboard.html">My Major</a></li>
+            <li><a class="dropdown-item text-white" href="./mycourse.html">My Courses</a></li>
+            <li><a class="dropdown-item text-white" href="./mygrade.html">My Grades</a></li>
+            <li><a class="dropdown-item text-white" href="#">My Library</a></li>
+            <li><a class="dropdown-item text-white" href="./events.html">School Events</a></li>
+          </ul>
+        </div>
+        <div class="text-center">
+          <img src="./main/image/Western.png" class="img-fluid" alt="Logo">
+        </div>
+      </div>
+
+      <!-- Main Content -->
+      <div class="col-md-9 flex-grow-1 overflow-auto p-4">
+        <div class="content">
+          <h4>My Major</h4>
+          <p><strong>Student:</strong> Te Senglong (0018248)</p>
+          <p><strong>Admission Number:</strong> 42614</p>
+          <p><strong>Faculty/Department:</strong> Faculty of Science and Technology</p>
+          <p><strong>Level of Study:</strong> Bachelor</p>
+          <p><strong>Major:</strong> Computer Science</p>
+          <p><strong>Admission Date:</strong> 06-Dec-2024</p>
+          <p><strong>Curriculum:</strong> BA COMS Curriculum</p>
+          <p><strong>Intake Number:</strong> 1</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

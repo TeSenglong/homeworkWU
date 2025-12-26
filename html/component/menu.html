@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+
+            .dropdown {
+                 position: relative; 
+                 display: inline-block;
+                  width: 200px; 
+                } 
+                .dropdown>button>H4 {
+                    font-size:larger;
+                } 
+            .dropdown button { 
+                width: 100%; 
+                padding: 10px; 
+                background-color: #007bff00; 
+                /* color: white;  */
+                border: none; 
+                cursor: pointer; 
+                font-size: 16px; 
+            } 
+        
+            .dropdown-menu { 
+            display: none;
+             position: absolute; 
+             top: 100%; left: 0; 
+             width: 100%; 
+             /* background-color: #fff;  */
+             border: 1px solid #ddd; 
+             box-shadow: 0 2px 8px rgba(0,0,0,0.15); 
+             list-style: none; padding: 0; margin: 0; 
+             z-index: 1000; } 
+             .dropdown-menu li { 
+                width: 100%; 
+            } 
+             .dropdown-menu a { 
+                display: block; 
+                padding: 10px; 
+                text-decoration: none; 
+                color: #333; 
+            } 
+            .dropdown-menu a:hover { 
+                    background-color: #f1f1f1; 
+                }
+            .dropdown:hover .dropdown-menu {
+                         display: block; 
+                        }
+
+        body{
+            margin: 0;
+        }
+        .main{
+            background: #d8d8d8;
+            height: auto;
+        }
+        .container-menu{
+                /* margin: 20px; */
+                background: #d4f0f7;
+                display: flex;
+                flex-direction:row;
+                justify-content: space-around;
+                height: fit-content;
+        }
+        .sect{
+            /* background: #d70000; */
+           width: 100vw;
+           display: flex;
+           justify-content: center; 
+           margin-bottom: 20px;
+        }
+        .sect-1{
+            width: 80%;
+            height: 30vh;
+            background: white;
+            display: flex;
+            justify-content: center;
+        }
+        .sect-2{
+            width: 80%;
+            height: 30vh;
+            background: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        .box1{
+            background: #000;
+            height: 100%;
+            width: 50%;
+        }
+        .box2{
+            background: rebeccapurple;
+            height: 100%;
+            width: 50%;
+        }
+    </style>
+</head>
+<body>
+    <main class="main">
+        <menu class="container-menu">
+            <div class="dropdown"> 
+                <button><H4>About us </H4></button> 
+                <ul class="dropdown-menu"> 
+                    <li><a href="./dashboard.html">My Major</a></li> 
+                    <li><a href="./mycourse.html">My Courses</a></li> 
+                    <li><a href="./mygrade.html">My Grades</a></li> 
+                    <li><a href="#">My Library</a></li> 
+                </ul>
+             </div>
+            <div class="dropdown"> 
+                <button><H4>Faculties</H4></button> 
+                <ul class="dropdown-menu"> 
+                    <li><a href="./dashboard.html">My Major</a></li> 
+                    <li><a href="./mycourse.html">My Courses</a></li> 
+                    <li><a href="./mygrade.html">My Grades</a></li> 
+                    <li><a href="#">My Library</a></li> 
+                </ul>
+             </div>
+            <div class="dropdown"> 
+                <button><H4>After Graduated</H4></button> 
+                <ul class="dropdown-menu"> 
+                    <li><a href="./dashboard.html">My Major</a></li> 
+                    <li><a href="./mycourse.html">My Courses</a></li> 
+                    <li><a href="./mygrade.html">My Grades</a></li> 
+                    <li><a href="#">My Library</a></li> 
+                </ul>
+             </div>
+            <div class="dropdown"> 
+                <button><H4>Office</H4></button> 
+                <ul class="dropdown-menu"> 
+                    <li><a href="./dashboard.html">My Major</a></li> 
+                    <li><a href="./mycourse.html">My Courses</a></li> 
+                    <li><a href="./mygrade.html">My Grades</a></li> 
+                    <li><a href="#">My Library</a></li> 
+                </ul>
+             </div>
+            <div class="dropdown"> 
+                <button><H4>Enent</H4></button> 
+                <ul class="dropdown-menu"> 
+                    <li><a href="./dashboard.html">My Major</a></li> 
+                    <li><a href="./mycourse.html">My Courses</a></li> 
+                    <li><a href="./mygrade.html">My Grades</a></li> 
+                    <li><a href="#">My Library</a></li> 
+                </ul>
+            </div>
+        </menu>
+        <body>
+            <section class="sect">
+                <div class="sect-1">
+                    <h5>section1</h5>
+
+                </div>
+            </section>
+
+            <section class="sect">
+                <div class="sect-2">
+                    <div class="box1">div1</div>
+                    <div class="box2">div2</div>
+                </div>
+            </section>
+
+            <section class="sect">
+                <div class="sect-1">
+                    <h5>section3</h5>
+
+                </div>
+            </section>
+
+            <section class="sect">
+                <div class="sect-1">
+                    <h5>section4</h5>
+
+                </div>
+            </section>
+        </body>
+    </main>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

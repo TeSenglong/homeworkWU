@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>University Dashboard - My Grades</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .sidebar {
+      height: 100vh;
+      background-color: #24a7ed;
+      color: white;
+    }
+    @media (max-width: 767.98px){
+            .sidebar {
+                height: auto;
+                display: flex;
+                }
+            .logoo{
+                font-size: 4vw;}
+            .img{
+                display: none;
+              }
+                  .content{
+                    flex-direction: column;
+                   }
+    }
+  
+    @media (min-width: 768.98px){
+            .logoo{
+                font-size: 2vw;
+    }
+    }
+    .imgg{
+      height:50%;
+      align-items: end;
+      justify-content: center;
+      display: flex;
+    }
+    .img{
+      height: 100px;
+    }
+    .sidebar a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      padding: 10px 20px;
+    }
+    .sidebar a:hover {
+      background-color: #495057;
+    }
+    .main-content {
+      padding: 30px;
+    }
+    .dashboard-title {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .summary {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+    .text-muted-end {
+      text-align: end;
+      color: #6c757d;
+    }
+  </style>
+</head>
+<body>
+  <div class="container-fluid">
+    <div class="row">
+      <!-- Sidebar -->
+      <div class="col-md-3 sidebar ">
+        <h4 class="p-3 dropdown-item logoo">Western University</h4>
+        <div class=" d-none d-md-block  "> 
+            <a class="dropdown-item " href="./dashboard.html">My Major</a> 
+            <a class="dropdown-item" href="./mycourse.html">My Courses</a> 
+            <a class="dropdown-item" href="./mygrade.html">My Grades</a> 
+            <a class="dropdown-item" href="#">My Library</a> 
+        </div>
+
+        <div class="col-3 d-md-none  p-2 "> 
+            <div class="dropdown"> 
+            <button class="btn btn-primary dropdown-toggle w-100" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+                Menu
+            </button> 
+            <ul class="dropdown-menu bg-primary" aria-labelledby="dropdownMenuButton"> 
+                <li><a class="dropdown-item" href="./dashboard.html">My Major</a></li> 
+                <li><a class="dropdown-item" href="./mycourse.html">My Courses</a></li> 
+                <li><a class="dropdown-item" href="./mygrade.html">My Grades</a></li> 
+                <li><a class="dropdown-item" href="#">My Library</a></li> 
+            </ul> 
+            </div> 
+          </div>
+          <div class="imgg" alt="logo">
+            <img class="img" src="/image/Western.png" >
+          </div>
+      </div>
+      
+
+      <!-- Main Content -->
+      <div class="col-md-9 main-content">
+        <div class="dashboard-title">My Grades</div>
+        <p>Term: 2024S1(Dec-Apr)-B22Y1S1(1st) | Major: Computer Science Bachelor</p>
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped">
+            <thead class="table-primary">
+              <tr>
+                <th>CourseCode</th>
+                <th>Course Title</th>
+                <th>Alpha. Grade</th>
+                <th>Credits Attempt.</th>
+                <th>Credits Earned</th>
+                <th>GradePoint</th>
+                <th>TotalPoint</th>
+                <th>Remarks</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>STFA102</td>
+                <td>Fundamental of Animation</td>
+                <td>B</td>
+                <td>3</td>
+                <td>3</td>
+                <td>3.00</td>
+                <td>9</td>
+                <td>Good</td>
+              </tr>
+              <tr>
+                <td>MKT102</td>
+                <td>Introduction to Digital Marketing</td>
+                <td>A</td>
+                <td>3</td>
+                <td>3</td>
+                <td>3.75</td>
+                <td>11.25</td>
+                <td>Excellent</td>
+              </tr>
+              <tr>
+                <td>STIE101</td>
+                <td>IT Essentials</td>
+                <td>B+</td>
+                <td>3</td>
+                <td>3</td>
+                <td>3.25</td>
+                <td>9.75</td>
+                <td>Very Good</td>
+              </tr>
+              <tr>
+                <td>LAW103</td>
+                <td>Public Administration</td>
+                <td>C</td>
+                <td>3</td>
+                <td>3</td>
+                <td>2.25</td>
+                <td>6.75</td>
+                <td>Satisfactory</td>
+              </tr>
+              <tr>
+                <td>BUS101</td>
+                <td>Introduction to Business</td>
+                <td>C+</td>
+                <td>3</td>
+                <td>3</td>
+                <td>2.50</td>
+                <td>7.5</td>
+                <td>Fair</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="summary">
+          <p>Total Credits Transferred: 0</p>
+          <p>Total Credits Attained: 0</p>
+          <p>Cumulative GPA: 0.00</p>
+        </div>
+        <div class="text-muted-end">Te Senglong</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
